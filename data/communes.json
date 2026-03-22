@@ -1,0 +1,642 @@
+[
+  {
+    "nom": "Mons",
+    "slug": "mons",
+    "province": "hainaut",
+    "lat": 50.4542,
+    "lng": 3.952,
+    "codePostal": "7000"
+  },
+  {
+    "nom": "Charleroi",
+    "slug": "charleroi",
+    "province": "hainaut",
+    "lat": 50.4108,
+    "lng": 4.4446,
+    "codePostal": "6000"
+  },
+  {
+    "nom": "La Louvière",
+    "slug": "la-louviere",
+    "province": "hainaut",
+    "lat": 50.4783,
+    "lng": 4.1875,
+    "codePostal": "7100"
+  },
+  {
+    "nom": "Tournai",
+    "slug": "tournai",
+    "province": "hainaut",
+    "lat": 50.6053,
+    "lng": 3.3882,
+    "codePostal": "7500"
+  },
+  {
+    "nom": "Mouscron",
+    "slug": "mouscron",
+    "province": "hainaut",
+    "lat": 50.7454,
+    "lng": 3.2186,
+    "codePostal": "7700"
+  },
+  {
+    "nom": "Binche",
+    "slug": "binche",
+    "province": "hainaut",
+    "lat": 50.4093,
+    "lng": 4.1664,
+    "codePostal": "7130"
+  },
+  {
+    "nom": "Soignies",
+    "slug": "soignies",
+    "province": "hainaut",
+    "lat": 50.5761,
+    "lng": 4.0704,
+    "codePostal": "7060"
+  },
+  {
+    "nom": "Thuin",
+    "slug": "thuin",
+    "province": "hainaut",
+    "lat": 50.3388,
+    "lng": 4.2902,
+    "codePostal": "6530"
+  },
+  {
+    "nom": "Châtelet",
+    "slug": "chatelet",
+    "province": "hainaut",
+    "lat": 50.4016,
+    "lng": 4.5223,
+    "codePostal": "6200"
+  },
+  {
+    "nom": "Fleurus",
+    "slug": "fleurus",
+    "province": "hainaut",
+    "lat": 50.4785,
+    "lng": 4.5462,
+    "codePostal": "6220"
+  },
+  {
+    "nom": "Sambreville",
+    "slug": "sambreville",
+    "province": "hainaut",
+    "lat": 50.4373,
+    "lng": 4.5982,
+    "codePostal": "5060"
+  },
+  {
+    "nom": "Ath",
+    "slug": "ath",
+    "province": "hainaut",
+    "lat": 50.6315,
+    "lng": 3.7776,
+    "codePostal": "7800"
+  },
+  {
+    "nom": "Braine-le-Comte",
+    "slug": "braine-le-comte",
+    "province": "hainaut",
+    "lat": 50.6085,
+    "lng": 4.1367,
+    "codePostal": "7090"
+  },
+  {
+    "nom": "Enghien",
+    "slug": "enghien",
+    "province": "hainaut",
+    "lat": 50.7015,
+    "lng": 4.0327,
+    "codePostal": "7850"
+  },
+  {
+    "nom": "Lessines",
+    "slug": "lessines",
+    "province": "hainaut",
+    "lat": 50.7141,
+    "lng": 3.8323,
+    "codePostal": "7860"
+  },
+  {
+    "nom": "Courcelles",
+    "slug": "courcelles",
+    "province": "hainaut",
+    "lat": 50.4691,
+    "lng": 4.3617,
+    "codePostal": "6180"
+  },
+  {
+    "nom": "Manage",
+    "slug": "manage",
+    "province": "hainaut",
+    "lat": 50.5036,
+    "lng": 4.2384,
+    "codePostal": "7170"
+  },
+  {
+    "nom": "Frameries",
+    "slug": "frameries",
+    "province": "hainaut",
+    "lat": 50.4078,
+    "lng": 3.9021,
+    "codePostal": "7080"
+  },
+  {
+    "nom": "Saint-Ghislain",
+    "slug": "saint-ghislain",
+    "province": "hainaut",
+    "lat": 50.4546,
+    "lng": 3.8199,
+    "codePostal": "7330"
+  },
+  {
+    "nom": "Chimay",
+    "slug": "chimay",
+    "province": "hainaut",
+    "lat": 50.0499,
+    "lng": 4.312,
+    "codePostal": "6460"
+  },
+  {
+    "nom": "Beaumont",
+    "slug": "beaumont",
+    "province": "hainaut",
+    "lat": 50.2367,
+    "lng": 4.2381,
+    "codePostal": "6500"
+  },
+  {
+    "nom": "Boussu",
+    "slug": "boussu",
+    "province": "hainaut",
+    "lat": 50.4349,
+    "lng": 3.7983,
+    "codePostal": "7300"
+  },
+  {
+    "nom": "Quaregnon",
+    "slug": "quaregnon",
+    "province": "hainaut",
+    "lat": 50.4408,
+    "lng": 3.8669,
+    "codePostal": "7390"
+  },
+  {
+    "nom": "Dour",
+    "slug": "dour",
+    "province": "hainaut",
+    "lat": 50.3962,
+    "lng": 3.7779,
+    "codePostal": "7370"
+  },
+  {
+    "nom": "Estinnes",
+    "slug": "estinnes",
+    "province": "hainaut",
+    "lat": 50.4051,
+    "lng": 4.1256,
+    "codePostal": "7120"
+  },
+  {
+    "nom": "Liège",
+    "slug": "liege",
+    "province": "liege",
+    "lat": 50.6326,
+    "lng": 5.5797,
+    "codePostal": "4000"
+  },
+  {
+    "nom": "Seraing",
+    "slug": "seraing",
+    "province": "liege",
+    "lat": 50.5944,
+    "lng": 5.504,
+    "codePostal": "4100"
+  },
+  {
+    "nom": "Herstal",
+    "slug": "herstal",
+    "province": "liege",
+    "lat": 50.6668,
+    "lng": 5.6319,
+    "codePostal": "4040"
+  },
+  {
+    "nom": "Verviers",
+    "slug": "verviers",
+    "province": "liege",
+    "lat": 50.5882,
+    "lng": 5.8645,
+    "codePostal": "4800"
+  },
+  {
+    "nom": "Ans",
+    "slug": "ans",
+    "province": "liege",
+    "lat": 50.6641,
+    "lng": 5.523,
+    "codePostal": "4430"
+  },
+  {
+    "nom": "Flémalle",
+    "slug": "flemalle",
+    "province": "liege",
+    "lat": 50.5967,
+    "lng": 5.4544,
+    "codePostal": "4400"
+  },
+  {
+    "nom": "Grâce-Hollogne",
+    "slug": "grace-hollogne",
+    "province": "liege",
+    "lat": 50.6322,
+    "lng": 5.4731,
+    "codePostal": "4460"
+  },
+  {
+    "nom": "Saint-Nicolas",
+    "slug": "saint-nicolas",
+    "province": "liege",
+    "lat": 50.6379,
+    "lng": 5.5183,
+    "codePostal": "4420"
+  },
+  {
+    "nom": "Visé",
+    "slug": "vise",
+    "province": "liege",
+    "lat": 50.7387,
+    "lng": 5.7013,
+    "codePostal": "4600"
+  },
+  {
+    "nom": "Eupen",
+    "slug": "eupen",
+    "province": "liege",
+    "lat": 50.6295,
+    "lng": 6.0337,
+    "codePostal": "4700"
+  },
+  {
+    "nom": "Spa",
+    "slug": "spa",
+    "province": "liege",
+    "lat": 50.4923,
+    "lng": 5.8636,
+    "codePostal": "4900"
+  },
+  {
+    "nom": "Huy",
+    "slug": "huy",
+    "province": "liege",
+    "lat": 50.5187,
+    "lng": 5.2398,
+    "codePostal": "4500"
+  },
+  {
+    "nom": "Waremme",
+    "slug": "waremme",
+    "province": "liege",
+    "lat": 50.6984,
+    "lng": 5.2528,
+    "codePostal": "4300"
+  },
+  {
+    "nom": "Lierneux",
+    "slug": "lierneux",
+    "province": "liege",
+    "lat": 50.2894,
+    "lng": 5.7985,
+    "codePostal": "4990"
+  },
+  {
+    "nom": "Stavelot",
+    "slug": "stavelot",
+    "province": "liege",
+    "lat": 50.389,
+    "lng": 5.9339,
+    "codePostal": "4970"
+  },
+  {
+    "nom": "Malmedy",
+    "slug": "malmedy",
+    "province": "liege",
+    "lat": 50.4282,
+    "lng": 6.0282,
+    "codePostal": "4960"
+  },
+  {
+    "nom": "Welkenraedt",
+    "slug": "welkenraedt",
+    "province": "liege",
+    "lat": 50.6592,
+    "lng": 5.9696,
+    "codePostal": "4840"
+  },
+  {
+    "nom": "Soumagne",
+    "slug": "soumagne",
+    "province": "liege",
+    "lat": 50.6132,
+    "lng": 5.7393,
+    "codePostal": "4630"
+  },
+  {
+    "nom": "Beyne-Heusay",
+    "slug": "beyne-heusay",
+    "province": "liege",
+    "lat": 50.5977,
+    "lng": 5.6885,
+    "codePostal": "4610"
+  },
+  {
+    "nom": "Fléron",
+    "slug": "fleron",
+    "province": "liege",
+    "lat": 50.6137,
+    "lng": 5.6891,
+    "codePostal": "4620"
+  },
+  {
+    "nom": "Arlon",
+    "slug": "arlon",
+    "province": "luxembourg",
+    "lat": 49.6833,
+    "lng": 5.8167,
+    "codePostal": "6700"
+  },
+  {
+    "nom": "Bastogne",
+    "slug": "bastogne",
+    "province": "luxembourg",
+    "lat": 50.0043,
+    "lng": 5.7175,
+    "codePostal": "6600"
+  },
+  {
+    "nom": "Marche-en-Famenne",
+    "slug": "marche-en-famenne",
+    "province": "luxembourg",
+    "lat": 50.2273,
+    "lng": 5.3452,
+    "codePostal": "6900"
+  },
+  {
+    "nom": "Virton",
+    "slug": "virton",
+    "province": "luxembourg",
+    "lat": 49.5692,
+    "lng": 5.5308,
+    "codePostal": "6760"
+  },
+  {
+    "nom": "Neufchâteau",
+    "slug": "neufchateau",
+    "province": "luxembourg",
+    "lat": 49.8414,
+    "lng": 5.4337,
+    "codePostal": "6840"
+  },
+  {
+    "nom": "Libramont",
+    "slug": "libramont",
+    "province": "luxembourg",
+    "lat": 49.9209,
+    "lng": 5.3754,
+    "codePostal": "6800"
+  },
+  {
+    "nom": "Florenville",
+    "slug": "florenville",
+    "province": "luxembourg",
+    "lat": 49.698,
+    "lng": 5.3165,
+    "codePostal": "6820"
+  },
+  {
+    "nom": "Aubange",
+    "slug": "aubange",
+    "province": "luxembourg",
+    "lat": 49.5697,
+    "lng": 5.7996,
+    "codePostal": "6791"
+  },
+  {
+    "nom": "Messancy",
+    "slug": "messancy",
+    "province": "luxembourg",
+    "lat": 49.5913,
+    "lng": 5.8127,
+    "codePostal": "6780"
+  },
+  {
+    "nom": "Durbuy",
+    "slug": "durbuy",
+    "province": "luxembourg",
+    "lat": 50.3564,
+    "lng": 5.457,
+    "codePostal": "6940"
+  },
+  {
+    "nom": "La Roche-en-Ardenne",
+    "slug": "la-roche-en-ardenne",
+    "province": "luxembourg",
+    "lat": 50.1838,
+    "lng": 5.5746,
+    "codePostal": "6980"
+  },
+  {
+    "nom": "Vielsalm",
+    "slug": "vielsalm",
+    "province": "luxembourg",
+    "lat": 50.2885,
+    "lng": 5.9175,
+    "codePostal": "6690"
+  },
+  {
+    "nom": "Saint-Hubert",
+    "slug": "saint-hubert",
+    "province": "luxembourg",
+    "lat": 50.0236,
+    "lng": 5.3793,
+    "codePostal": "6870"
+  },
+  {
+    "nom": "Namur",
+    "slug": "namur",
+    "province": "namur",
+    "lat": 50.4669,
+    "lng": 4.8674,
+    "codePostal": "5000"
+  },
+  {
+    "nom": "Andenne",
+    "slug": "andenne",
+    "province": "namur",
+    "lat": 50.4857,
+    "lng": 5.0973,
+    "codePostal": "5300"
+  },
+  {
+    "nom": "Dinant",
+    "slug": "dinant",
+    "province": "namur",
+    "lat": 50.2612,
+    "lng": 4.9124,
+    "codePostal": "5500"
+  },
+  {
+    "nom": "Philippeville",
+    "slug": "philippeville",
+    "province": "namur",
+    "lat": 50.1998,
+    "lng": 4.5543,
+    "codePostal": "5600"
+  },
+  {
+    "nom": "Ciney",
+    "slug": "ciney",
+    "province": "namur",
+    "lat": 50.2978,
+    "lng": 5.0997,
+    "codePostal": "5590"
+  },
+  {
+    "nom": "Gembloux",
+    "slug": "gembloux",
+    "province": "namur",
+    "lat": 50.562,
+    "lng": 4.7035,
+    "codePostal": "5030"
+  },
+  {
+    "nom": "Fosses-la-Ville",
+    "slug": "fosses-la-ville",
+    "province": "namur",
+    "lat": 50.3919,
+    "lng": 4.7017,
+    "codePostal": "5070"
+  },
+  {
+    "nom": "Rochefort",
+    "slug": "rochefort",
+    "province": "namur",
+    "lat": 50.1596,
+    "lng": 5.2205,
+    "codePostal": "5580"
+  },
+  {
+    "nom": "Anhée",
+    "slug": "anhee",
+    "province": "namur",
+    "lat": 50.3049,
+    "lng": 4.8824,
+    "codePostal": "5537"
+  },
+  {
+    "nom": "Beauraing",
+    "slug": "beauraing",
+    "province": "namur",
+    "lat": 50.1143,
+    "lng": 4.9564,
+    "codePostal": "5570"
+  },
+  {
+    "nom": "Couvin",
+    "slug": "couvin",
+    "province": "namur",
+    "lat": 50.0534,
+    "lng": 4.4886,
+    "codePostal": "5660"
+  },
+  {
+    "nom": "Walcourt",
+    "slug": "walcourt",
+    "province": "namur",
+    "lat": 50.2541,
+    "lng": 4.4337,
+    "codePostal": "5650"
+  },
+  {
+    "nom": "Wavre",
+    "slug": "wavre",
+    "province": "brabant-wallon",
+    "lat": 50.7167,
+    "lng": 4.6,
+    "codePostal": "1300"
+  },
+  {
+    "nom": "Ottignies",
+    "slug": "ottignies",
+    "province": "brabant-wallon",
+    "lat": 50.6682,
+    "lng": 4.5692,
+    "codePostal": "1340"
+  },
+  {
+    "nom": "Braine-l'Alleud",
+    "slug": "braine-lalleud",
+    "province": "brabant-wallon",
+    "lat": 50.6831,
+    "lng": 4.3717,
+    "codePostal": "1420"
+  },
+  {
+    "nom": "Waterloo",
+    "slug": "waterloo",
+    "province": "brabant-wallon",
+    "lat": 50.7175,
+    "lng": 4.3997,
+    "codePostal": "1410"
+  },
+  {
+    "nom": "Nivelles",
+    "slug": "nivelles",
+    "province": "brabant-wallon",
+    "lat": 50.5981,
+    "lng": 4.33,
+    "codePostal": "1400"
+  },
+  {
+    "nom": "Jodoigne",
+    "slug": "jodoigne",
+    "province": "brabant-wallon",
+    "lat": 50.7138,
+    "lng": 4.8641,
+    "codePostal": "1370"
+  },
+  {
+    "nom": "Tubize",
+    "slug": "tubize",
+    "province": "brabant-wallon",
+    "lat": 50.6883,
+    "lng": 4.2017,
+    "codePostal": "1480"
+  },
+  {
+    "nom": "Genappe",
+    "slug": "genappe",
+    "province": "brabant-wallon",
+    "lat": 50.6102,
+    "lng": 4.448,
+    "codePostal": "1470"
+  },
+  {
+    "nom": "Chastre",
+    "slug": "chastre",
+    "province": "brabant-wallon",
+    "lat": 50.6021,
+    "lng": 4.6316,
+    "codePostal": "1450"
+  },
+  {
+    "nom": "Lasne",
+    "slug": "lasne",
+    "province": "brabant-wallon",
+    "lat": 50.6506,
+    "lng": 4.4679,
+    "codePostal": "1380"
+  }
+]

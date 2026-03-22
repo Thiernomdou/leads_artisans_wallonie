@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base ──────────────────────────────────────────────── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-surface text-navy-900 font-sans;
+    font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3 {
+    @apply font-display tracking-tight;
+    text-rendering: optimizeLegibility;
+  }
+
+  h4, h5, h6 {
+    @apply font-sans font-semibold;
+  }
+
+  ::selection {
+    @apply bg-primary-100 text-primary-800;
+  }
+}
+
+/* ── Components ────────────────────────────────────────── */
+@layer components {
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2
+           bg-blue-gradient text-white font-semibold
+           py-3 px-6 rounded-2xl
+           shadow-soft hover:shadow-hover
+           transition-all duration-200
+           hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-amber {
+    @apply inline-flex items-center justify-center gap-2
+           bg-amber-gradient text-navy-900 font-bold
+           py-3 px-6 rounded-2xl
+           shadow-soft hover:shadow-hover
+           transition-all duration-200
+           hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2
+           bg-white/10 backdrop-blur-sm text-white font-semibold
+           py-3 px-6 rounded-2xl border border-white/20
+           transition-all duration-200
+           hover:bg-white/20 hover:-translate-y-0.5;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2
+           bg-white text-primary-600 font-semibold
+           py-3 px-6 rounded-2xl border-2 border-primary-200
+           transition-all duration-200
+           hover:border-primary-400 hover:shadow-soft;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white rounded-3xl shadow-card border border-gray-100/80
+           transition-all duration-200
+           hover:shadow-hover hover:-translate-y-0.5;
+  }
+
+  .card-flat {
+    @apply bg-white rounded-3xl border border-gray-100/80;
+  }
+
+  /* Form */
+  .input-field {
+    @apply w-full bg-white border border-gray-200 rounded-xl px-4 py-3
+           text-gray-900 placeholder-gray-400 text-sm
+           focus:outline-none focus:ring-2 focus:ring-primary-500/30 focus:border-primary-400
+           transition-all duration-150;
+  }
+
+  .label {
+    @apply block text-xs font-semibold text-gray-500 uppercase tracking-wide mb-1.5;
+  }
+
+  /* Typography */
+  .display-title {
+    @apply font-display font-bold text-navy-900 tracking-tight leading-tight;
+  }
+
+  .section-title {
+    @apply font-display font-bold text-3xl md:text-4xl text-navy-900 tracking-tight mb-4;
+  }
+
+  .section-subtitle {
+    @apply text-base md:text-lg text-gray-500 max-w-2xl mx-auto leading-relaxed;
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-green  { @apply badge bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100; }
+  .badge-blue   { @apply badge bg-primary-50 text-primary-700 ring-1 ring-primary-100; }
+  .badge-amber  { @apply badge bg-amber-50 text-amber-700 ring-1 ring-amber-100; }
+  .badge-gray   { @apply badge bg-gray-100 text-gray-600; }
+
+  /* Section spacing */
+  .section-pad { @apply py-16 md:py-24; }
+  .container-pad { @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8; }
+}
+
+/* ── Utilities ─────────────────────────────────────────── */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
+
+/* ── Stars ─────────────────────────────────────────────── */
+.star-filled { color: #F59E0B; }
+.star-empty  { color: #E5E7EB; }
+
+/* ── Hero gradient ─────────────────────────────────────── */
+.hero-gradient {
+  background: linear-gradient(135deg, #060D1F 0%, #0F1F3D 45%, #162952 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-gradient::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 70% 50%, rgba(37,99,235,.18) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 40% at 20% 80%, rgba(245,158,11,.08) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+/* ── Noise texture overlay ─────────────────────────────── */
+.noise::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  opacity: .4;
+}
+
+/* ── Animations ────────────────────────────────────────── */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-ring {
+  0%   { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+.animate-fade-up   { animation: fade-up 0.5s ease-out both; }
+.animate-fade-up-2 { animation: fade-up 0.5s ease-out 0.1s both; }
+.animate-fade-up-3 { animation: fade-up 0.5s ease-out 0.2s both; }
+
+.pulse-ring {
+  position: relative;
+}
+.pulse-ring::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 9999px;
+  background: currentColor;
+  animation: pulse-ring 1.4s ease-out infinite;
+}
